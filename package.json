@@ -43,7 +43,7 @@
     "eslint-plugin-tailwindcss": "4.4.0",
     "eslint-plugin-vue": "10.13.0",
     "happy-dom": "21.0.4",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0",
