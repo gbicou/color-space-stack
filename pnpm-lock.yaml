@@ -199,8 +199,8 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0))
       '@fontsource-utils/scss':
-        specifier: 0.2.4
-        version: 0.2.4
+        specifier: 0.3.0
+        version: 0.3.0
       '@stylistic/eslint-plugin':
         specifier: 5.10.0
         version: 5.10.0(eslint@10.17.0(jiti@2.7.0))
@@ -329,8 +329,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource-utils/scss@0.2.4':
-    resolution: {integrity: sha512-QmfdOQG4jE/LNM7N/i2OGz0MJhizdUkIVwCxT3d1IiFPH1Up9QTS6rtVvnaoYF7CQTnDq5inwNzAhu+tR+rSCQ==}
+  '@fontsource-utils/scss@0.3.0':
+    resolution: {integrity: sha512-8CsYhGT5Bh05LATcs81w+K6E2GKpaUxzff8/1uEiwQ9aMdZ6OTpO3ibatA6VohLTkFmsxIE8nBdiuP9OBgvFWg==}
 
   '@fontsource-variable/nunito-sans@5.3.1':
     resolution: {integrity: sha512-5J/sDtwpJ9AnX70ztj6ZhzG+AI6rzjrLqBjGYp/A4qxrCbJiU93+J5I6piwvrD6q/lAc9x7aRUaLtJ4hlniDag==}
@@ -1873,7 +1873,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource-utils/scss@0.2.4': {}
+  '@fontsource-utils/scss@0.3.0': {}
 
   '@fontsource-variable/nunito-sans@5.3.1': {}
 
