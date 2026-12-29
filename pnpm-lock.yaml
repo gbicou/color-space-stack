@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/nunito-sans':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 6.0.0
+        version: 6.0.0
       colorjs.io:
         specifier: 0.7.1
         version: 0.7.1
@@ -332,8 +332,8 @@ packages:
   '@fontsource-utils/scss@0.4.0':
     resolution: {integrity: sha512-uzzcugRCHQELAJK2q/yUsRdPLzYiP2aS0QgY+/S99JFkEmXaoSDxAoICekiJNdXHELPT8fc3IuzWQTAbf3ljXA==}
 
-  '@fontsource-variable/nunito-sans@5.3.1':
-    resolution: {integrity: sha512-5J/sDtwpJ9AnX70ztj6ZhzG+AI6rzjrLqBjGYp/A4qxrCbJiU93+J5I6piwvrD6q/lAc9x7aRUaLtJ4hlniDag==}
+  '@fontsource-variable/nunito-sans@6.0.0':
+    resolution: {integrity: sha512-NW3jao9OF5JsNo1Qw/LzwHKI2tmnYxicfGcikLDb4Ai/+G4HK3i65qIQyhkwxZKK49vkKK6Lk62Fp6iypfvn1Q==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1875,7 +1875,7 @@ snapshots:
 
   '@fontsource-utils/scss@0.4.0': {}
 
-  '@fontsource-variable/nunito-sans@5.3.1': {}
+  '@fontsource-variable/nunito-sans@6.0.0': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
