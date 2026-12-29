@@ -9,8 +9,7 @@ const options = ref<OptionKey[]>(['hsl', 'lch', 'oklch'])
 const selectedOptions = computed(() =>
   Object.entries(Options)
     .filter(([key]) => options.value.includes(key as OptionKey))
-    .map(([, option]) => option),
-)
+    .map(([, option]) => option))
 
 const range_0_100 = range(0, 100, 10)
 
